@@ -1,0 +1,16 @@
+@media screen and (max-width:991px) {
+
+    .navbar-brand{
+        position: relative;
+        right: 40%;
+    }
+
+}
+
+@media screen and (min-width:991px) {
+
+    .custom_change1{
+        display: none;
+    }
+
+}

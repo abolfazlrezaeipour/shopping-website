@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>پروژه فروشگاهی-اموزشی</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.rtl.min.css"
+      integrity="sha384-+4j30LffJ4tgIMrq9CwHvn0NjEvmuDCOfk6Rpg2xg7zgOxWWtLtozDEEVvBPgHqE"
+      crossorigin="anonymous"
+    />
+    <!-- <link rel="stylesheet" href="bootstrap.min.css" integrity="sha384-WJUUqfoMmnfkBLne5uxXj+na/c7sesSJ32gI7GfCk4zO4GthUKhSEGyvQ839BC51" crossorigin="anonymous"> -->
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body style="width: 100%;">
+
+
+
+
+    <!-- start header -->
+
+    <!-- start header -->
+    <div class="custom_container1" style="width: 100%;">
+      <nav class="navbar sticky-top navbar-expand-lg rounded-top rounded-5 navbar-dark" style="background-color: rgb(32, 16, 124);">
+          <div class="container-fluid p-1 nav_custom1" >
+            <a class="navbar-brand" href="../mainpage/mainPage.html">
+              <img src="../img/logo.svg" alt="" class="logo" >
+            </a>
+            <button class="navbar-toggler hamburger_menu border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">
+              <span class="line line1"></span>
+              <span class="line line2"></span>
+              <span class="line line3"></span>
+            </button>
+            <div class="offcanvas offcanvas-start custom_change1" style="transition: all 0.4s ease-in; background-color: rgb(32, 16, 124);" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel">
+              <div class="offcanvas-header justify-content-center" >
+                <a href="../mainpage/mainPage.html">
+                  <img src="../img/logo.svg" alt="" class="logo" style="width: 150px;">
+                </a>
+              </div>
+              <div class="offcanvas-body justify-content-center">
+                <form class="d-flex align-items-center p-0 header_search ms-0">
+                  <button class="border-0 rounded-4" type="submit" id="button-addon1">
+                    <i class="bi bi-search"></i>
+                </button> 
+                  <input type="text" name="search" class="form-control  rounded-4 input_custom border-0" required  placeholder="دنبال چی میگردی ؟" aria-label="Example text with button addon" aria-describedby="button-addon1">
+                </form>
+                <br>
+                <button type="button" class="btn bg-white rounded-5 " style="color: rgb(32, 16, 124); width: 100%; text-align: center;">
+                    ثبت نام/ورود
+                </button>
+                <p class="text-white mt-4">دسته بندی ها</p>
+                <p class="text-white mt-4">پروفایل ها </p>
+                <p class="text-white mt-4">صفحه کالا</p>
+                <p class="text-white mt-4">پیگیری سفارش</p>
+              </div>
+            </div>
+            <div class="collapse navbar-collapse nav_custom1 pt-1 pb-1">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item me-lg-4 me-2">
+                  <a class="nav-link" href="../Categories page/Categories.html">دسته بندی ها</a>
+                </li>
+                <li class="nav-item me-lg-4 me-2 ">
+                  <a href="../profile page/frofilePage.html" class="nav-link">پروفایل  </a>
+                </li>
+                <li class="nav-item me-lg-4 me-2">
+                  <a class="nav-link" href="../index.html">صفحه کالا</a>
+                </li>
+                <li class="nav-item me-lg-4 me-2">
+                  <a class="nav-link" href="../Follow up  page/FollowUpPage.html">پیگیری سفارش</a>
+                </li>
+              </ul>
+              <form class="d-flex align-items-center p-0 header_search ms-0">
+                <button class="border-0 rounded-4" type="submit" id="button-addon1">
+                  <i class="bi bi-search"></i>
+              </button> 
+                <input type="text" name="search" class="form-control  rounded-4 input_custom border-01" required  placeholder="هر چی میخوای جست و جو کن " aria-label="Example text with button addon" aria-describedby="button-addon1">
+              </form>
+              <button type="button" class="btn bg-white rounded-3 ms-3" style="color: rgb(32, 16, 124); font-size: 14px; font-weight: 500;">
+                  ثبت نام/ورود
+              </button>
+              <button type="button" class="btn bg-white rounded-3 me-5 ms-4" style="color: rgb(32, 16, 124); font-size: 14px; font-weight: 500;">
+                <i class="bi bi-cart"> سبد خرید</i>
+            </button>
+            </div>
+          </div>
+        </nav>
+  </div>
+    <!-- start body -->
+    <div class="container-fluid d-flex justify-content-center" >
+      <section class="container-fluid">
+        <h1 class="h1 d-flex justify-content-center mt-4" style="font-weight: 600; color: rgb(32, 16, 124);">محصولات</h1>
+
+        <div class="row d-flex mt-5 list-group">
+          <div class="col-1">
+            <a class="" data-bs-toggle="collapse" href="#collapseExample" role="button" aria-expanded="false" aria-controls="collapseExample">
+              <img src="img/icon1.png" alt="" width="25px" style="margin-right: 40%;">
+            </a>
+          </div>
+          <div class="col-11" style=" margin-right: 6%; margin-top: -25px; ">
+            <div class="owl-carousel owl-theme" >
+
+                <div class="item rounded-5" style="background-color: rgb(32, 16, 124);">
+                    <a href="#" class="text-decoration-none pe-2 ps-2  text-white a_custom">
+                      همه
+                    </a>
+                </div>
+                <div class="item rounded-5" style="background-color: rgb(32, 16, 124);">
+                    <a href="#" class="text-decoration-none pe-2 ps-2  text-white a_custom">
+                      لوازم اشپزخانه
+                    </a>
+                </div>
+                <div class="item rounded-5" style="background-color: rgb(32, 16, 124);">
+                    <a href="#" class="text-decoration-none pe-2 ps-2  text-white a_custom">
+                      گوشی هوشمند
+                    </a>
+                </div>
+                <div class="item rounded-5" style="background-color: rgb(32, 16, 124);">
+                    <a href="#" class="text-decoration-none pe-2 ps-2  text-white a_custom">
+                      اپل واچ
+                    </a>
+                </div>
+                <div class="item rounded-5" style="background-color: rgb(32, 16, 124);">
+                    <a href="#" class="text-decoration-none pe-2 ps-2  text-white a_custom">
+                      لپ تاپ
+                    </a>
+                </div>
+                <div class="item rounded-5" style="background-color: rgb(32, 16, 124);">
+                    <a href="#" class="text-decoration-none pe-2 ps-2 text-white a_custom">
+                      مانیتور
+                    </a>
+                </div>
+                <div class="item rounded-5" style="background-color: rgb(32, 16, 124);">
+                    <a href="#" class="text-decoration-none pe-2 ps-2  text-white a_custom">
+                      تلویزیون
+                    </a>
+                </div>
+                <div class="item rounded-5" style="background-color: rgb(32, 16, 124);">
+                    <a href="#" class="text-decoration-none pe-2 ps-2  text-white a_custom">
+                      لوازم جانبی گوشی
+                    </a>
+                </div>
+                <div class="item rounded-5" style="background-color: rgb(32, 16, 124);">
+                    <a href="#" class="text-decoration-none pe-2 ps-2  text-white a_custom">
+                       یخچال ساید
+                    </a>
+                </div>
+                <div class="item rounded-5" style="background-color: rgb(32, 16, 124);">
+                  <a href="#" class="text-decoration-none pe-2 ps-2  text-white a_custom">
+                    اون توستر
+                  </a>
+              </div>
+            </div>
+          </div>
+          <div class="collapse mt-5" id="collapseExample">
+            <div class="row">
+              <div class="col-6 col-md-3 col-lg-2">
+                <div class="top_link">
+                    <a href="#" class="text-decoration-none text-secondary">ترتیب : </a>
+                    <div class="form-check mt-2">
+                      <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1" checked>
+                      <label class="form-check-label" for="flexRadioDefault1">
+                        قیمت کم به زیاد
+                      </label>
+                    </div>
+                    <div class="form-check mt-2">
+                      <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2" >
+                      <label class="form-check-label" for="flexRadioDefault2">
+                        قیمت زیاد به کم
+                      </label>
+                    </div>
+                    <div class="form-check mt-2">
+                      <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1">
+                      <label class="form-check-label" for="flexRadioDefault1">
+                        محبوب ترین ها
+                      </label>
+                    </div>
+                    <div class="form-check mt-2">
+                      <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1">
+                      <label class="form-check-label" for="flexRadioDefault1">
+                        پرفروش ترین ها
+                      </label>
+                    </div>
+                </div>
+              </div>
+              <div class="col-6 col-md-3 col-lg-2">
+                <div class="top_link">
+                    <a href="#" class="text-decoration-none text-secondary">ارسال : </a>
+                    <div class="form-check mt-2">
+                      <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1" checked>
+                      <label class="form-check-label" for="flexRadioDefault1">
+                        ارسال سریع
+                      </label>
+                    </div>
+                    <div class="form-check mt-2">
+                      <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2" >
+                      <label class="form-check-label" for="flexRadioDefault2">
+                        1-2 روز کاری
+                      </label>
+                    </div>
+                    <div class="form-check mt-2">
+                      <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1">
+                      <label class="form-check-label" for="flexRadioDefault1">
+                        8-10 روز کاری
+                      </label>
+                    </div>
+                    <div class="form-check mt-2">
+                      <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1">
+                      <label class="form-check-label" for="flexRadioDefault1">
+                        ارسال عادی
+                      </label>
+                    </div>
+                </div>
+              </div>
+              <div class="col-6 col-md-3 col-lg-2">
+                <div class="top_link">
+                    <a href="#" class="text-decoration-none text-secondary">برند : </a>
+                    <div class="form-check mt-2">
+                      <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1" checked>
+                      <label class="form-check-label" for="flexRadioDefault1">
+                        همه
+                      </label>
+                    </div>
+                    <div class="form-check mt-2">
+                      <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2" >
+                      <label class="form-check-label" for="flexRadioDefault2">
+                        سامسونگ
+                      </label>
+                    </div>
+                    <div class="form-check mt-2">
+                      <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1">
+                      <label class="form-check-label" for="flexRadioDefault1">
+                        اپل
+                      </label>
+                    </div>
+                    <div class="form-check mt-2">
+                      <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1">
+                      <label class="form-check-label" for="flexRadioDefault1">
+                        اینتل
+                      </label>
+                    </div>
+                </div>
+              </div>
+              <div class="row mt-3">
+                <a href="#" class="text-primary text-decoration-none col-9 col-sm-10 col-lg-11" style="font-size: 18px;">
+                  کنسل
+                </a>
+                <button class="btn btn-primary col-3 col-sm-2 col-lg-1" >
+                  اعمال فیلتر
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+  </div>
+
+  <!-- body -->
+  <div class="container mt-3" style="max-width: 1200px;">
+    <div class="row">
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex align-items-center justify-content-center my-2 ">
+        <div class="card mb-3 ">
+          <img src="img/tv2.png" class="card-img-top" alt="..." width="100%">
+          <div class="card-body">
+            <p class="card-title" style="font-size: 17px; font-weight: 600; color: rgb(32, 16, 124);">تلویزیون LED 50 اینچ</p>
+            <div class="card-text row mt-4">
+              <p class="col-6" style="color:#666; font-weight: 600;">750000 تومان</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex align-items-center justify-content-center my-2 ">
+        <div class="card mb-3 ">
+          <img src="img/XBOX2.jpg" class="card-img-top" alt="..." width="100%">
+          <div class="card-body">
+            <p class="card-title" style="font-size: 17px; font-weight: 600; color: rgb(32, 16, 124);">کنسول بازی Xbox</p>
+            <div class="card-text row mt-4">
+              <p class="col-6" style="color:#666; font-weight: 600;">750000 تومان</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex align-items-center justify-content-center my-2 ">
+        <div class="card mb-3 ">
+          <img src="img/tv2.png" class="card-img-top" alt="..." width="100%">
+          <div class="card-body">
+            <p class="card-title" style="font-size: 17px; font-weight: 600; color: rgb(32, 16, 124);">تلویزیون LED 50 اینچ</p>
+            <div class="card-text row mt-4">
+              <p class="col-6" style="color:#666; font-weight: 600;">750000 تومان</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex align-items-center justify-content-center my-2 ">
+        <div class="card mb-3 ">
+          <img src="img/XBOX2.jpg" class="card-img-top" alt="..." width="100%">
+          <div class="card-body">
+            <p class="card-title" style="font-size: 17px; font-weight: 600; color: rgb(32, 16, 124);">کنسول بازی Xbox</p>
+            <div class="card-text row mt-4">
+              <p class="col-6" style="color:#666; font-weight: 600;">750000 تومان</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex align-items-center justify-content-center my-2 ">
+        <div class="card mb-3 ">
+          <img src="img/tv2.png" class="card-img-top" alt="..." width="100%">
+          <div class="card-body">
+            <p class="card-title" style="font-size: 17px; font-weight: 600; color: rgb(32, 16, 124);">تلویزیون LED 50 اینچ</p>
+            <div class="card-text row mt-4">
+              <p class="col-6" style="color:#666; font-weight: 600;">750000 تومان</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex align-items-center justify-content-center my-2 ">
+        <div class="card mb-3 ">
+          <img src="img/XBOX2.jpg" class="card-img-top" alt="..." width="100%">
+          <div class="card-body">
+            <p class="card-title" style="font-size: 17px; font-weight: 600; color: rgb(32, 16, 124);">کنسول بازی Xbox</p>
+            <div class="card-text row mt-4">
+              <p class="col-6" style="color:#666; font-weight: 600;">750000 تومان</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex align-items-center justify-content-center my-2 ">
+        <div class="card mb-3 ">
+          <img src="img/tv2.png" class="card-img-top" alt="..." width="100%">
+          <div class="card-body">
+            <p class="card-title" style="font-size: 17px; font-weight: 600; color: rgb(32, 16, 124);">تلویزیون LED 50 اینچ</p>
+            <div class="card-text row mt-4">
+              <p class="col-6" style="color:#666; font-weight: 600;">750000 تومان</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex align-items-center justify-content-center my-2 ">
+        <div class="card mb-3 ">
+          <img src="img/XBOX2.jpg" class="card-img-top" alt="..." width="100%">
+          <div class="card-body">
+            <p class="card-title" style="font-size: 17px; font-weight: 600; color: rgb(32, 16, 124);">کنسول بازی Xbox</p>
+            <div class="card-text row mt-4">
+              <p class="col-6" style="color:#666; font-weight: 600;">750000 تومان</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex align-items-center justify-content-center my-2 ">
+        <div class="card mb-3 ">
+          <img src="img/tv2.png" class="card-img-top" alt="..." width="100%">
+          <div class="card-body">
+            <p class="card-title" style="font-size: 17px; font-weight: 600; color: rgb(32, 16, 124);">تلویزیون LED 50 اینچ</p>
+            <div class="card-text row mt-4">
+              <p class="col-6" style="color:#666; font-weight: 600;">750000 تومان</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex align-items-center justify-content-center my-2 ">
+        <div class="card mb-3 ">
+          <img src="img/XBOX2.jpg" class="card-img-top" alt="..." width="100%">
+          <div class="card-body">
+            <p class="card-title" style="font-size: 17px; font-weight: 600; color: rgb(32, 16, 124);">کنسول بازی Xbox</p>
+            <div class="card-text row mt-4">
+              <p class="col-6" style="color:#666; font-weight: 600;">750000 تومان</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex align-items-center justify-content-center my-2 ">
+        <div class="card mb-3 ">
+          <img src="img/tv2.png" class="card-img-top" alt="..." width="100%">
+          <div class="card-body">
+            <p class="card-title" style="font-size: 17px; font-weight: 600; color: rgb(32, 16, 124);">تلویزیون LED 50 اینچ</p>
+            <div class="card-text row mt-4">
+              <p class="col-6" style="color:#666; font-weight: 600;">750000 تومان</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex align-items-center justify-content-center my-2 ">
+        <div class="card mb-3 ">
+          <img src="img/XBOX2.jpg" class="card-img-top" alt="..." width="100%">
+          <div class="card-body">
+            <p class="card-title" style="font-size: 17px; font-weight: 600; color: rgb(32, 16, 124);">کنسول بازی Xbox</p>
+            <div class="card-text row mt-4">
+              <p class="col-6" style="color:#666; font-weight: 600;">750000 تومان</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+  <!-- paggination  -->
+
+  <div class="container d-flex justify-content-center align-item-center">
+    <ul class="pagination_custom1">
+      <li><a href="#">1</a></li>
+      <li><a href="#">2</a></li>
+      <li><a href="#">3</a></li>
+      <li><a href="#">4</a></li>
+      <li><a href="#">5</a></li>
+    </ul>
+  </div>
+
+   
+<!-- start footer -->
+<footer class="container-fluid bg_footer">
+  <div class="row " style="background-color: rgb(218, 236, 253);">
+      <div class="col-md-3 col-6 serv text-center">
+          <img src="img/serv3.svg" alt="">
+          <p>ضمانت اصل بودن کالا</p>
+      </div>
+      <div class="col-md-3 col-6 serv text-center">
+          <img src="img/serv4.svg" alt="">
+          <p>هفت روز ضمانت بازگشت</p>
+      </div>
+      <div class="col-md-3 col-6 serv text-center">
+          <img src="img/serv2.svg" alt="">
+          <p>پرداخت درب منزل</p>
+      </div>
+      <div class="col-md-3 col-6 serv text-center">
+          <img src="img/serv1.svg" alt="">
+          <p>پشتیبانی همه روزه</p>
+      </div>
+  </div>
+  <div class="container border-bottom pb-3 pt-3">
+      <div class="row">
+          <div class="col-6 col-sm">
+              <div class="box_footer_links">
+                  <p><a href="#">راهنمایی خرید از تاپ کالا</a></p>
+                  <ul>
+                      <li><a href="#">نحوه ثبت سفارش</a></li>
+                      <li><a href="#">رویه ارسال سفارش</a></li>
+                      <li><a href="#">شیوه های پرداخت</a></li>
+                  </ul>
+              </div>
+          </div>
+          <div class="col-6 col-sm">
+              <div class="box_footer_links">
+                  <p><a href="#">خدمات مشتریان</a></p>
+                  <ul>
+                      <li><a href="#">پاسخ به پرسش های متداول</a></li>
+                      <li><a href="#">رویه های بازگردانی کالا</a></li>
+                      <li><a href="#">شرایط استفاده</a></li>
+                      <li><a href="#">حریم خصوصی</a></li>
+                  </ul>
+              </div>
+          </div>
+          <div class="col-6 col-sm mt-5 mt-sm-0">
+              <div class="box_footer_links">
+                  <p><a href="#">با تاپ کالا</a></p>
+                  <ul>
+                      <li><a href="#">فروش در تاپ کالا</a></li>
+                      <li><a href="#">همکاری با سازمان‌ها</a></li>
+                      <li><a href="#">فرصت‌های شغلی</a></li>
+                      <li><a href="#">تماس با تاپ کالا</a></li>
+                      <li><a href="#">درباره تاپ کالا</a></li>
+                  </ul>
+              </div>
+          </div>
+          <div class="col-6 col-sm mt-5 mt-sm-0">
+            <div class="footer_form">
+                <p>از تخفیف‌ها و جدیدترین‌های تاپ کالا باخبر شوید:
+                </p>
+                <form>
+                    <div class="input-group text-right">
+                        <input type="text" class="form-control form-control-sm rounded-right bg-white input_search" placeholder="آدرس ایمیل خود را وارد کنید">
+                        <div class="input-group-prepend">
+                          <div class="input-group-text bg-info border-0 " style="position: absolute; padding: 6px; left: 0px; border-radius: 0;">
+                            <a href="#" class="text-white">ارسال</a>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+                <p class="pt-4">تاپ کالا را در شبکه‌های اجتماعی دنبال کنید:
+                </p>
+                <div class="social_instagram text-center">
+                    <a href="#"><img src="img/instagrams.svg" class="px-1" alt="">اینستاگرام تاپ کالا</a>
+                </div>
+            </div>
+        </div>
+      </div>
+  </div>
+  <div class="container pt-3">
+      <div class="row">
+          <div class="footer_box_right ml-auto">
+              <p>هفت روز هفته ، ۲۴ ساعت شبانه‌روز پاسخگوی شما هستیم</p>
+              <ul class="list-inline">
+                  <li class="list-inline-item">شماره تماس :<a href="#">۶۱۹۳۰۰۰۰ - ۰۲۱,۹۵۱۱۹۰۹۵ - ۰۲۱  </a></li>
+                  <li class="list-inline-item">آدرس ایمیل :<a href="#">info@topkala.com
+                  </a></li>
+              </ul>
+          </div>
+      </div>
+  </div>
+</footer>
+
+
+    
+
+
+
+
+ <!-- ------------------------------------------------------------------------------------------ -->
+    <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa"
+    crossorigin="anonymous"
+    ></script>
+    <!-- یا -->
+
+    <!-- <script src="bootstrap.bundle.min.js" 
+    integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script> -->
+
+    <script src="js/slider1.js"></script>
+    <script src="js/slider2.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+
+    <script>
+      var menuIcon=document.querySelector(".hamburger_menu");
+      var navBar=document.querySelector(".navbar");
+
+      menuIcon.addEventListener("click",()=>{
+      navBar.classList.toggle("change")
+      })
+    </script>
+
+    <script>
+        $(document).ready()
+        {
+            var owl = $('.owl-carousel');
+            owl.owlCarousel({
+                items:4,
+                rtl: true,
+                nav: true,
+                loop: false,
+                autoWidth: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 4
+                    }
+                }
+            });
+        }
+    </script>
+
+
+</body>
+</html>
+
+
+

@@ -1,0 +1,299 @@
+@font-face {
+    font-family: 'vazir';
+    src: url("../fonts/Vazir.woff") format('woff');
+}
+body{
+    font-family: 'vazir';
+    font-weight: 400;
+    font-size: 14px;
+    padding: 0;
+    margin-right: 5px;
+
+}
+a{
+    font-size: 12px;
+}
+a{
+    text-decoration: none;
+}
+::-webkit-input-placeholder { /* WebKit, Blink, Edge */
+    font-size: 12px;
+    font-weight: 500;
+}
+:-moz-placeholder { /* Mozilla Firefox 4 to 18 */
+font-size: 12px;
+    opacity:  1;
+    font-weight: 500;
+}
+::-moz-placeholder { /* Mozilla Firefox 19+ */
+font-size: 12px;
+    opacity:  1;
+    font-weight: 500;
+}
+:-ms-input-placeholder { /* Internet Explorer 10-11 */
+font-size: 12px;
+font-weight: 500;
+}
+::-ms-input-placeholder { /* Microsoft Edge */
+font-size: 12px;
+font-weight: 500;
+}
+    
+::placeholder { /* Most modern browsers support this now. */
+font-size: 12px;
+font-weight: 500;
+}
+    
+.logo{
+    width: 110px;
+}
+.hamburger_menu{
+    width: 60px;
+    height: 30px;
+    position: fixed;
+    top: 50px;
+    right: 50px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    position: absolute;
+    top: 16px;
+    right: 2%;
+}
+.hamburger_menu:focus{
+    border: 0;
+    box-shadow: none;
+    outline: none;
+}
+.line{
+    width: 90%;
+    height: 4px;
+    background-color: rgb(255, 255, 255);
+    transition: all 1.5s;
+}
+.change .line1{
+    transform: rotatez(-360deg) ;
+}
+
+.change .line3{
+    transform: rotatez(360deg);
+}
+.custom_container1{
+    width: 100%;
+    height: 81px;
+    background-color: rgba(162, 151, 185, 0.774);
+    border-bottom-left-radius: 55px;
+    border-bottom-right-radius: 55px;
+    position: sticky;
+    top:0;
+    z-index: 1000;
+}
+.btn_form{
+    background-color: rgb(218, 206, 228);
+}
+.btn_form:hover{
+    background-color: rgb(218, 206, 228);
+    border-color: rgb(218, 206, 228);
+}
+.input_custom:focus{
+    outline: none;
+    box-shadow: none;
+    border: none;
+}
+.header_search{
+    display: flex !important;
+    flex-direction: row-reverse;
+}
+.header_search button{
+    position: absolute ;
+    width: 36px;
+    height: 36px;
+    background-color: rgb(219, 210, 226);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* ...... */
+
+.custom_card1{
+    background-color: rgb(11, 0, 109);
+    padding-top: 40px;
+    border-radius: 25px;
+}
+.carousel_custom_s{
+    background-color: #fff;
+    padding-bottom: 10px;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+
+/* .......  */
+
+.nav_custom1 ul li a{
+    color: white;
+    font-weight: 500;
+}
+.nav_custom1 ul li a:hover{
+    color: white;
+}
+.nav-link {
+    overflow: hidden;
+    position: relative;
+}
+.nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: white;
+    z-index: 1;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.5s ease-in-out;
+}
+.nav-link::before {
+    content: "";
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: white;
+    z-index: 1;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.5s ease-in-out ;
+}
+.nav-link:hover::before{
+    transform: scalex(1);
+}
+.nav-link:hover::after{
+    transform: scalex(1);
+}
+.custom_info1{
+    font-size: 13px;
+    outline: 2.3px yellow solid;
+    border-radius: 9px;
+    padding: 2px 4px 0 4px;
+    width: 16px;
+}
+.top_link a{
+    font-size: 16px;
+}
+
+
+.owl-dots {
+    display: none;
+}
+
+.owl-nav {
+    display: none;
+}
+
+.owl-carousel div a{
+    background-image: url("img/bootcamp.jpg") no-repeat 100%;
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    background-repeat: no-repeat;
+}
+
+.a_custom5{
+    font-size: 17px;
+    background-color: rgb(57, 10, 167);
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 12px 15px;
+    border-radius: 4px;
+    text-align: center;
+    margin-right: 60%;
+    margin-top: 20px;
+}
+.a_custom5:hover{
+    color: snow;
+}
+
+
+/*  */
+
+.h3_custom{
+    position: relative;
+    width: fit-content;
+    border-bottom: 3px solid #00159b;
+}
+
+
+
+/*start footer*/
+.border_bottom {
+    border-bottom: 1px solid #f2f2f2
+}
+
+.border_bottom1 {
+    border-bottom: 1px solid #b0bec5
+}
+
+.bg_footer {
+    background: rgb(27, 0, 88);
+}
+
+.box_footer_links p a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.box_footer_links ul {
+    margin: 0;
+    padding: 0;
+}
+
+.box_footer_links ul li {
+    list-style: none;
+}
+
+.box_footer_links ul li a {
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 30px;
+}
+
+.footer_form p {
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.social_instagram {
+    background-image: linear-gradient(266deg, #4e60d3, #913baf 35%, #d52d88 68%, #f26d4f);
+    width: 159px;
+    height: 45px;
+    border-radius: 9px;
+    text-align: center !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .11);
+    color: #fff;
+    font-weight: 700;
+    display: inline-flex;
+    font-size: 12px;
+    line-height: 45px;
+}
+
+.social_instagram a {
+    color: #fff;
+}
+
+.footer_box_right {
+    color: #ffffff;
+}
+
+.footer_box_right ul li a {
+    color: #ffffff;
+}
+
+.footer_box_right li:nth-of-type(2) {
+    border-right: 1px solid #ffffff;
+    padding-right: 10px;
+}

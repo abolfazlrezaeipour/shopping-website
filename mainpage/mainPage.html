@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>پروژه فروشگاهی-اموزشی</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.rtl.min.css"
+      integrity="sha384-+4j30LffJ4tgIMrq9CwHvn0NjEvmuDCOfk6Rpg2xg7zgOxWWtLtozDEEVvBPgHqE"
+      crossorigin="anonymous"
+    />
+    <!-- <link rel="stylesheet" href="bootstrap.min.css" integrity="sha384-WJUUqfoMmnfkBLne5uxXj+na/c7sesSJ32gI7GfCk4zO4GthUKhSEGyvQ839BC51" crossorigin="anonymous"> -->
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/cssfull.css">
+    <link rel="stylesheet" href="css/css1.css" media="screen and (max-width: 1365px)"/>
+    <link rel="stylesheet" href="css/css2.css" media="screen and (min-width: 1366px)"/>
+    <link rel="stylesheet" href="css/css3.css" media="screen and (min-width: 1680px)"/>
+    <link rel="stylesheet" href="../css/owl.carousel.min.css">
+    <link rel="stylesheet" href="../css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+</head>
+<body style="width: 100%;">
+
+
+
+
+    <!-- start header -->
+    <div class="custom_container1" style="width: 100%;">
+        <nav class="navbar sticky-top navbar-expand-lg rounded-top rounded-5 navbar-dark" style="background-color: rgb(32, 16, 124);">
+            <div class="container-fluid p-1 nav_custom1" >
+              <a class="navbar-brand" href="#">
+                <img src="../img/logo.svg" alt="" class="logo" >
+              </a>
+              <button class="navbar-toggler hamburger_menu border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">
+                <span class="line line1"></span>
+                <span class="line line2"></span>
+                <span class="line line3"></span>
+              </button>
+              <div class="offcanvas offcanvas-start custom_change1" style="transition: all 0.4s ease-in; background-color: rgb(32, 16, 124);" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel">
+                <div class="offcanvas-header justify-content-center" >
+                  <a href="#">
+                    <img src="../img/logo.svg" alt="" class="logo" style="width: 150px;">
+                  </a>
+                </div>
+                <div class="offcanvas-body justify-content-center">
+                  <form class="d-flex align-items-center p-0 header_search ms-0">
+                    <button class="border-0 rounded-4" type="submit" id="button-addon1">
+                      <i class="bi bi-search"></i>
+                  </button> 
+                    <input type="text" name="search" class="form-control  rounded-4 input_custom border-0" required  placeholder="دنبال چی میگردی ؟" aria-label="Example text with button addon" aria-describedby="button-addon1">
+                  </form>
+                  <br>
+                  <button type="button" class="btn bg-white rounded-5 " style="color: rgb(32, 16, 124); width: 100%; text-align: center;">
+                      ثبت نام/ورود
+                  </button>
+                  <p class="text-white mt-4">دسته بندی ها</p>
+                  <p class="text-white mt-4">پروفایل ها </p>
+                  <p class="text-white mt-4">صفحه کالا</p>
+                  <p class="text-white mt-4">پیگیری سفارش</p>
+                </div>
+              </div>
+              <div class="collapse navbar-collapse nav_custom1 pt-1 pb-1">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  <li class="nav-item me-lg-4 me-2">
+                    <a class="nav-link" href="../Categories page/Categories.html">دسته بندی ها</a>
+                  </li>
+                  <li class="nav-item me-lg-4 me-2 ">
+                    <a href="../profile page/frofilePage.html" class="nav-link">پروفایل  </a>
+                  </li>
+                  <li class="nav-item me-lg-4 me-2">
+                    <a class="nav-link" href="../index.html">صفحه کالا</a>
+                  </li>
+                  <li class="nav-item me-lg-4 me-2">
+                    <a class="nav-link" href="../Follow up  page/FollowUpPage.html">پیگیری سفارش</a>
+                  </li>
+                </ul>
+                <form class="d-flex align-items-center p-0 header_search ms-0">
+                  <button class="border-0 rounded-4" type="submit" id="button-addon1">
+                    <i class="bi bi-search"></i>
+                </button> 
+                  <input type="text" name="search" class="form-control  rounded-4 input_custom border-01" required  placeholder="هر چی میخوای جست و جو کن " aria-label="Example text with button addon" aria-describedby="button-addon1">
+                </form>
+                <button type="button" class="btn bg-white rounded-3 ms-3" style="color: rgb(32, 16, 124); font-size: 14px; font-weight: 500;">
+                    ثبت نام/ورود
+                </button>
+                <button type="button" class="btn bg-white rounded-3 me-5 ms-4" style="color: rgb(32, 16, 124); font-size: 14px; font-weight: 500;">
+                  <i class="bi bi-cart"> سبد خرید</i>
+              </button>
+              </div>
+            </div>
+          </nav>
+    </div>
+
+<!-- .......  -->
+
+    <div class="container-fluid mt-3" >
+      <div class="row">
+        <div class="col-12 d-md-none mb-4">
+          <div id="carouselExampleSlidesOnly" class="carousel " data-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img class="d-block w-100" src="../img/laptop.jpg" alt="First slide">
+              </div>
+              <div class="carousel-item">
+                <img class="d-block w-100" src="../img/laptop.jpg" alt="Second slide">
+              </div>
+              <div class="carousel-item">
+                <img class="d-block w-100" src="../img/laptop.jpg" alt="Third slide">
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class=" col-12 col-sm-12 col-md-4 col-lg-3  order-0 order-sm-0 order-md-0 order-lg-0 p-0 p-sm-0 p-md-0 p-lg-0 px-lg-2 ">
+          <div class="sticky-top" style="top: 80px !important; z-index: 900;">
+            <div class="col roadmap-section d-none ms-5 ms-md-0 d-md-flex d-lg-flex order-1 order-sm-1 order-md-0 order-lg-0 p-lg-0 mt-5 mt-sm-5 mt-md-3 my-lg-0 flex-column justify-content-between" style="position: relative; top: -20px;">
+              <div class="row mt-4 bg-white rounded-3" style="max-width: 290px;">
+                <div class="col-5">
+                  <img src="../img/Xbox.jpg" alt="" width="76px">
+                </div>
+                <div class="col-7">
+                  <h6 style="font-weight: 600; color: #666;">کنسول بازی</h6>
+                  <p>محبوب ترین مدل های کنسول بازی</p>
+                </div>
+              </div>
+              <div class="row mt-4 bg-white rounded-3" style="max-width: 290px;">
+                <div class="col-5">
+                  <img src="../img/iphone.jpg" alt="" width="76px">
+                </div>
+                <div class="col-7">
+                  <h6 style="font-weight: 600; color: #666;">گوشی هوشمند</h6>
+                  <p>محبوب ترین گوشی های هوشمند بازار</p>
+                </div>
+              </div>
+              <div class="row mt-4 bg-white rounded-3" style="max-width: 290px;">
+                <div class="col-5">
+                  <img src="../img/watch.jfif" alt="" width="76px">
+                </div>
+                <div class="col-7">
+                  <h6 style="font-weight: 600; color: #666;">ساعت های هوشمند</h6>
+                  <p>پر فروش ترین ساعت های هوشمند بازار</p>
+                </div>
+              </div>
+            </div>
+            <div class="col  px-4 px-sm-4 px-md-2 px-lg-3 mb-3 ">
+              <div class="d-block d-sm-block d-md-block d-lg-block mt-0 pt-2">
+                <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" style="position: relative; top: -80px;">
+                  <div>
+                    <img src="img/medal.svg" alt="" style="width: 80px;" class="medal_i_custom">
+                  </div>
+                  <div class="carousel-inner custom_card1">
+                    <div class="row w-100">
+                      <p class="h6 text-white" style="position: relative; margin-right: 50%; bottom: 20px ;">تخفیفات ویژه</p>
+                    </div>
+                    <div class="carousel-item carousel_custom_s active" data-bs-interval="4000">
+                        <div class="card-text_custom_s">
+                          <div class="card mb-3 border-0" style="box-shadow: 0 0 10px 0px #888;">
+                            <img src="../img/iphone.jpg" class="card-img-top card-img-customs" alt="..." width="100%">
+                            <div class="card-body">
+                              <p class="card-title " style=" font-size:16px; font-weight: 500; color: rgb(0, 183, 255);">گوشی همراه مدل iphone 13 pro max</p>
+                              <div class="card-text row mt-3">
+                                <p class="col-12"><del style="color: #888;">54,600,000</del></p>
+                                <p class="col-12" style="color: rgb(32, 16, 124); font-weight: 600; position: relative; bottom: 10px;">50,000,000 تومان</p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item carousel_custom_s" data-bs-interval="4000">
+                      <div class="card-text_custom_s">
+                        <div class="card mb-3 border-0" style="box-shadow: 0 0 10px 0px #888;">
+                          <img src="../img/iphone.jpg" class="card-img-top card-img-customs" alt="..." width="100%">
+                          <div class="card-body">
+                            <p class="card-title " style=" font-size:16px; font-weight: 500; color: rgb(0, 183, 255);">گوشی همراه مل iphone 13 pro max</p>
+                            <div class="card-text row mt-3">
+                              <p class="col-12"><del style="color: #888;">54,600,000</del></p>
+                              <p class="col-12" style="color: rgb(32, 16, 124); font-weight: 600; position: relative; bottom: 10px;">50,000,000 تومان</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="carousel-item carousel_custom_s" data-bs-interval="4000">
+                      <div class="card-text_custom_s">
+                        <div class="card mb-3 border-0" style="box-shadow: 0 0 10px 0px #888;">
+                          <img src="../img/iphone.jpg" class="card-img-top card-img-customs" alt="..." width="100%">
+                          <div class="card-body">
+                            <p class="card-title " style=" font-size:16px; font-weight: 500; color: rgb(0, 183, 255);">گوشی همراه مل iphone 13 pro max</p>
+                            <div class="card-text row mt-3">
+                              <p class="col-12"><del style="color: #888;">54,600,000</del></p>
+                              <p class="col-12" style="color: rgb(24, 0, 158); font-weight: 600; position: relative; bottom: 10px;" >50,000,000 تومان</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <button class="carousel-control-prev " type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                  </button>
+                  <button class="carousel-control-next " type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col d-flex ms-5 ms-md-0 d-md-none order-1 order-sm-1 order-md-0 my-lg-0 flex-column justify-content-between" >
+          <div class="row mt-4 bg-white rounded-3">
+            <div class="col-5">
+              <img src="../img/Xbox.jpg" alt="" width="76px">
+            </div>
+            <div class="col-7">
+              <h6 style="font-weight: 600; color: #666;">کنسول بازی</h6>
+              <p>محبوب ترین مدل های کنسول بازی</p>
+            </div>
+          </div>
+          <div class="row mt-4 bg-white rounded-3" >
+            <div class="col-5">
+              <img src="../img/iphone.jpg" alt="" width="76px">
+            </div>
+            <div class="col-7">
+              <h6 style="font-weight: 600; color: #666;">گوشی هوشمند</h6>
+              <p>محبوب ترین گوشی های هوشمند بازار</p>
+            </div>
+          </div>
+          <div class="row mt-4 bg-white rounded-3" >
+            <div class="col-5">
+              <img src="../img/watch.jfif" alt="" width="76px">
+            </div>
+            <div class="col-7">
+              <h6 style="font-weight: 600; color: #666;">ساعت های هوشمند</h6>
+              <p>پر فروش ترین ساعت های هوشمند بازار</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-12 col-md-8 col-lg-9 order-1 order-sm-1 order-md-1 order-lg-1  p-0 p-sm-0 p-md-0 p-lg-2 px-lg-5 ">
+          
+          <div class="d-none d-md-block">
+            <div id="carouselExampleSlidesOnly" class="carousel slide" data-ride="carousel">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img class="d-block w-100" src="../img/laptop.jpg" alt="First slide">
+                </div>
+                <div class="carousel-item">
+                  <img class="d-block w-100" src="../img/laptop.jpg" alt="Second slide">
+                </div>
+                <div class="carousel-item">
+                  <img class="d-block w-100" src="../img/laptop.jpg" alt="Third slide">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class=" order-1 order-sm-1 order-md-1 order-lg-1 mb-5 mt-3 mt-sm-5 mt-mb-3 my-lg-0 cource-section  p-0 p-sm-0 p-md-0 p-lg-4">
+            <div class="d-flex justify-content-between">
+              <h5 style="font-weight: 600; border-bottom: 3px solid rgb(32, 16, 124);">اخرین محصولات</h5>
+              <a href="#" class="btn btn-outline-dark rounded-5">همه رو ببین</a>
+            </div>
+          </div>
+
+          <div class="owl-carousel owl-theme">
+            <div class="item">
+              <div class="card mb-3 border-0" style="box-shadow: 0 0 10px 0px #888;">
+                <img src="../img/tv2.png" class="card-img-top" alt="..." width="100%">
+                <div class="card-body">
+                  <p class="card-title " style=" font-size:16px; font-weight: 500; color: rgb(0, 183, 255);">تلویزیون Smart مدل 50 اینچ</p>
+                  <div class="card-text row mt-2">
+                    <i class="text-secodary">5,000,000  تومان</i>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="card mb-3 border-0" style="box-shadow: 0 0 10px 0px #888;">
+                <img src="../img/tv2.png" class="card-img-top" alt="..." width="100%">
+                <div class="card-body">
+                  <p class="card-title " style=" font-size:16px; font-weight: 500; color: rgb(0, 183, 255);">تلویزیون Smart مدل 50 اینچ</p>
+                  <div class="card-text row mt-2">
+                    <i class="text-secodary">5,000,000  تومان</i>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="card mb-3 border-0" style="box-shadow: 0 0 10px 0px #888;">
+                <img src="../img/tv2.png" class="card-img-top" alt="..." width="100%">
+                <div class="card-body">
+                  <p class="card-title " style=" font-size:16px; font-weight: 500; color: rgb(0, 183, 255);">تلویزیون Smart مدل 50 اینچ</p>
+                  <div class="card-text row mt-2">
+                    <i class="text-secodary">5,000,000  تومان</i>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="card mb-3 border-0" style="box-shadow: 0 0 10px 0px #888;">
+                <img src="../img/tv2.png" class="card-img-top" alt="..." width="100%">
+                <div class="card-body">
+                  <p class="card-title " style=" font-size:16px; font-weight: 500; color: rgb(0, 183, 255);">تلویزیون Smart مدل 50 اینچ</p>
+                  <div class="card-text row mt-2">
+                    <i class="text-secodary">5,000,000  تومان</i>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="card mb-3 border-0" style="box-shadow: 0 0 10px 0px #888;">
+                <img src="../img/tv2.png" class="card-img-top" alt="..." width="100%">
+                <div class="card-body">
+                  <p class="card-title " style=" font-size:16px; font-weight: 500; color: rgb(0, 183, 255);">تلویزیون Smart مدل 50 اینچ</p>
+                  <div class="card-text row mt-2">
+                    <i class="text-secodary">5,000,000  تومان</i>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+            <!--start sldier-->
+          <div class="container-fluid mt-5">
+                <div class="row">
+                  <div class="col-md-12">
+                    <section>
+                      <div class="c-discount">
+                        <div class="c-box" style="font-size: 1px!important;">
+                          <div class="c-discount__content">
+                              <div class="js-discount-container  is-active  c-discount__content-container"
+                                   data-id="1">
+                                  <div class="c-discount__product js-discount-product  ">
+                                      <af
+                                              href="#"
+                                              aria-label="پخش کننده خانگی مکسیدر "
+                                              class="c-discount__product-url"></af>
+                                      <div class="o-grid">
+                                          <div class="row no-gutters">
+                                              <div class="col-6">
+                                                  <div class="c-discount__img js-url">
+                                                      <div class="c-discount__bottom-bar"></div>
+                                                      <img src="img/imgslider1.jpg"
+                                                           alt="پخش کننده خانگی مکسیدر سری MX-PS1403 مدل DV01">
+                                                  </div>
+                                              </div>
+                                              <div class="col-5">
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__price">
+                                                          <div class="c-discount__price--primary"><span
+                                                                  class="c-discount__price--original">۴۲۹,۰۰۰
+                                                                      <span>تومان</span></span><span
+                                                                  class="c-discount__price--now">۳۰۹,۰۰۰
+                                                                          <span>تومان</span></span></div>
+                                                          <div class="c-discount__price--discount">
+                                                              <div class="c-discount__price--discount-content">
+                                                                  ٪۲۸
+                                                                  <span> تخفیف </span></div>
+                                                          </div>
+                                                      </div>
+                                                      <div class="btn-invisible-call btn-invisible-call--finished-incredible">
+                                                          اتمام موجودی شگفت‌انگیز
+                                                      </div>
+                                                      <div class="c-discount__title">پخش کننده خانگی
+                                                          مکسیدر سری MX-PS1403 مدل DV01
+                                                      </div>
+                                                      <ul class="c-discount__ul">
+                                                          <li>صفحه نمایش لمسی: ندارد</li>
+                                                          <li>بلوتوث: دارد</li>
+                                                      </ul>
+                                                  </div>
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__counter c-discount__counter--main">
+                                                          <div class="c-counter js-counter-incredible"
+                                                               data-countdown="2018-09-23 00:00:57"
+                                                               data-countdownseconds="27112"></div>
+                                                          <div class="c-discount__counter-title">زمان
+                                                              باقیمانده تا
+                                                              پایان
+                                                              سفارش
+                                                          </div>
+                                                      </div>
+                                                      <div class="c-discount__counter c-discount__counter--finished">
+                                                          <div class="c-discount__price c-discount__price--normal">
+                                                              <div class="c-discount__price--primary"><span
+                                                                      class="c-discount__price--now">۳۰۹,۰۰۰
+                                                                      تومان</span><span class="c-discount__counter-title">
+                                                                      بدون تخفیف شگفت‌انگیز
+                                                                  </span></div>
+                                                          </div>
+                                                      </div>
+                                                  </div>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </div>
+                              </div>
+                              <div class="js-discount-container    c-discount__content-container"
+                                   data-id="2">
+                                  <div class="c-discount__product js-discount-product  "><a
+                                          href="#"
+                                          aria-label="ادو تویلت مردانه داویدف"
+                                          class="c-discount__product-url"></a>
+                                      <div class="o-grid">
+                                          <div class="row no-gutters">
+                                              <div class="col-6">
+                                                  <div class="c-discount__img js-url">
+                                                      <div class="c-discount__bottom-bar"></div>
+                                                      <img src="img/imgslider2.jpg"
+                                                           alt="ادو تویلت مردانه داویدف مدل Champion حجم 90 میلی لیتر">
+                                                  </div>
+                                              </div>
+                                              <div class="col-5">
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__price">
+                                                          <div class="c-discount__price--primary"><span
+                                                                  class="c-discount__price--original">۲۶۰,۰۰۰
+                                                                      <span>تومان</span></span><span
+                                                                  class="c-discount__price--now">۱۵۹,۰۰۰
+                                                                          <span>تومان</span></span></div>
+                                                          <div class="c-discount__price--discount">
+                                                              <div class="c-discount__price--discount-content">
+                                                                  ٪۳۹
+                                                                  <span> تخفیف </span></div>
+                                                          </div>
+                                                      </div>
+                                                      <div class="btn-invisible-call btn-invisible-call--finished-incredible">
+                                                          اتمام موجودی شگفت‌انگیز
+                                                      </div>
+                                                      <div class="c-discount__title">ادو تویلت مردانه
+                                                          داویدف مدل Champion حجم 90 میلی لیتر
+                                                      </div>
+                                                      <ul class="c-discount__ul">
+                                                          <li>نوع رایحه: تلخ</li>
+                                                          <li>نوع رایحه: خوراکی</li>
+                                                      </ul>
+                                                  </div>
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__counter c-discount__counter--main">
+                                                          <div class="c-counter js-counter-incredible"
+                                                               data-countdown="2018-09-23 00:00:57"
+                                                               data-countdownseconds="27112"></div>
+                                                          <div class="c-discount__counter-title">زمان
+                                                              باقیمانده تا
+                                                              پایان
+                                                              سفارش
+                                                          </div>
+                                                      </div>
+                                                      <div class="c-discount__counter c-discount__counter--finished">
+                                                          <div class="c-discount__price c-discount__price--normal">
+                                                              <div class="c-discount__price--primary"><span
+                                                                      class="c-discount__price--now">۱۵۹,۰۰۰
+                                                                      تومان</span><span class="c-discount__counter-title">
+                                                                      بدون تخفیف شگفت‌انگیز
+                                                                  </span></div>
+                                                          </div>
+                                                      </div>
+                                                  </div>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </div>
+                              </div>
+                              <div class="js-discount-container    c-discount__content-container"
+                                   data-id="3">
+                                  <div class="c-discount__product js-discount-product  "><a
+                                          href=""
+                                          aria-label="ماشین ظرفشویی رومیزی هاردستون "
+                                          class="c-discount__product-url"></a>
+                                      <div class="o-grid">
+                                          <div class="row no-gutters">
+                                              <div class="col-6">
+                                                  <div class="c-discount__img js-url">
+                                                      <div class="c-discount__bottom-bar"></div>
+                                                      <img src="img/imgslider3.jpg"
+                                                           alt="ماشین ظرفشویی رومیزی هاردستون مدل Silver DWM0601">
+                                                  </div>
+                                              </div>
+                                              <div class="col-5">
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__price">
+                                                          <div class="c-discount__price--primary"><span
+                                                                  class="c-discount__price--original">۲,۵۵۰,۰۰۰
+                                                                      <span>تومان</span></span><span
+                                                                  class="c-discount__price--now">۲,۱۹۹,۰۰۰
+                                                                          <span>تومان</span></span></div>
+                                                          <div class="c-discount__price--discount">
+                                                              <div class="c-discount__price--discount-content">
+                                                                  ٪۱۴
+                                                                  <span> تخفیف </span></div>
+                                                          </div>
+                                                      </div>
+                                                      <div class="btn-invisible-call btn-invisible-call--finished-incredible">
+                                                          اتمام موجودی شگفت‌انگیز
+                                                      </div>
+                                                      <div class="c-discount__title">ماشین ظرفشویی رومیزی
+                                                          هاردستون مدل Silver DWM0601
+                                                      </div>
+                                                      <ul class="c-discount__ul">
+                                                          <li>قفسه بالا: دارد</li>
+                                                          <li>نمایشگر: بله</li>
+                                                      </ul>
+                                                  </div>
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__counter c-discount__counter--main">
+                                                          <div class="c-counter js-counter-incredible"
+                                                               data-countdown="2018-09-23 00:00:57"
+                                                               data-countdownseconds="27112"></div>
+                                                          <div class="c-discount__counter-title">زمان
+                                                              باقیمانده تا
+                                                              پایان
+                                                              سفارش
+                                                          </div>
+                                                      </div>
+                                                      <div class="c-discount__counter c-discount__counter--finished">
+                                                          <div class="c-discount__price c-discount__price--normal">
+                                                              <div class="c-discount__price--primary"><span
+                                                                      class="c-discount__price--now">۲,۱۹۹,۰۰۰
+                                                                      تومان</span><span class="c-discount__counter-title">
+                                                                      بدون تخفیف شگفت‌انگیز
+                                                                  </span></div>
+                                                          </div>
+                                                      </div>
+                                                  </div>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </div>
+                              </div>
+                              <div class="js-discount-container    c-discount__content-container"
+                                   data-id="4">
+                                  <div class="c-discount__product js-discount-product  "><a
+                                          href=""
+                                          aria-label="کیف اداری "
+                                          class="c-discount__product-url"></a>
+                                      <div class="o-grid">
+                                          <div class="row no-gutters">
+                                              <div class="col-6">
+                                                  <div class="c-discount__img js-url">
+                                                      <div class="c-discount__bottom-bar"></div>
+                                                      <img src="img/imgslider4.jpg"
+                                                           alt="کیف اداری مدل 1-344"></div>
+                                              </div>
+                                              <div class="col-5">
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__price">
+                                                          <div class="c-discount__price--primary"><span
+                                                                  class="c-discount__price--original">۱۰۴,۵۰۰
+                                                                      <span>تومان</span></span><span
+                                                                  class="c-discount__price--now">۶۹,۰۰۰
+                                                                          <span>تومان</span></span></div>
+                                                          <div class="c-discount__price--discount">
+                                                              <div class="c-discount__price--discount-content">
+                                                                  ٪۳۴
+                                                                  <span> تخفیف </span></div>
+                                                          </div>
+                                                      </div>
+                                                      <div class="btn-invisible-call btn-invisible-call--finished-incredible">
+                                                          اتمام موجودی شگفت‌انگیز
+                                                      </div>
+                                                      <div class="c-discount__title">کیف اداری مدل 1-344
+                                                      </div>
+                                                      <ul class="c-discount__ul">
+                                                          <li>نوع: کیف اداری</li>
+                                                          <li>نحوه حمل: رودوشی</li>
+                                                      </ul>
+                                                  </div>
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__counter c-discount__counter--main">
+                                                          <div class="c-counter js-counter-incredible"
+                                                               data-countdown="2018-09-23 00:00:57"
+                                                               data-countdownseconds="27112"></div>
+                                                          <div class="c-discount__counter-title">زمان
+                                                              باقیمانده تا
+                                                              پایان
+                                                              سفارش
+                                                          </div>
+                                                      </div>
+                                                      <div class="c-discount__counter c-discount__counter--finished">
+                                                          <div class="c-discount__price c-discount__price--normal">
+                                                              <div class="c-discount__price--primary"><span
+                                                                      class="c-discount__price--now">۶۹,۰۰۰
+                                                                      تومان</span><span class="c-discount__counter-title">
+                                                                      بدون تخفیف شگفت‌انگیز
+                                                                  </span></div>
+                                                          </div>
+                                                      </div>
+                                                  </div>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </div>
+                              </div>
+                              <div class="js-discount-container    c-discount__content-container"
+                                   data-id="5">
+                                  <div class="c-discount__product js-discount-product  "><a
+                                          href=""
+                                          aria-label="لامپ ال ای دی 12 وات بروکس "
+                                          class="c-discount__product-url"></a>
+                                      <div class="o-grid">
+                                          <div class="row no-gutters">
+                                              <div class="col-6">
+                                                  <div class="c-discount__img js-url">
+                                                      <div class="c-discount__bottom-bar"></div>
+                                                      <img src="img/imgslider5.jpg"
+                                                           alt="لامپ ال ای دی 12 وات بروکس مدل A60 پایه E27">
+                                                  </div>
+                                              </div>
+                                              <div class="col-5">
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__price">
+                                                          <div class="c-discount__price--primary"><span
+                                                                  class="c-discount__price--original">۱۷,۶۰۰
+                                                                      <span>تومان</span></span><span
+                                                                  class="c-discount__price--now">۱۰,۵۰۰
+                                                                          <span>تومان</span></span></div>
+                                                          <div class="c-discount__price--discount">
+                                                              <div class="c-discount__price--discount-content">
+                                                                  ٪۴۱
+                                                                  <span> تخفیف </span></div>
+                                                          </div>
+                                                      </div>
+                                                      <div class="btn-invisible-call btn-invisible-call--finished-incredible">
+                                                          اتمام موجودی شگفت‌انگیز
+                                                      </div>
+                                                      <div class="c-discount__title">لامپ ال ای دی 12 وات
+                                                          بروکس مدل A60 پایه E27
+                                                      </div>
+                                                      <ul class="c-discount__ul">
+                                                          <li>شکل ظاهری: حبابی</li>
+                                                          <li>بازه توان مصرفی: 10.5 تا 20 وات</li>
+                                                      </ul>
+                                                  </div>
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__counter c-discount__counter--main">
+                                                          <div class="c-counter js-counter-incredible"
+                                                               data-countdown="2018-09-23 00:00:57"
+                                                               data-countdownseconds="27112"></div>
+                                                          <div class="c-discount__counter-title">زمان
+                                                              باقیمانده تا
+                                                              پایان
+                                                              سفارش
+                                                          </div>
+                                                      </div>
+                                                      <div class="c-discount__counter c-discount__counter--finished">
+                                                          <div class="c-discount__price c-discount__price--normal">
+                                                              <div class="c-discount__price--primary"><span
+                                                                      class="c-discount__price--now">۱۰,۵۰۰
+                                                                      تومان</span><span class="c-discount__counter-title">
+                                                                      بدون تخفیف شگفت‌انگیز
+                                                                  </span></div>
+                                                          </div>
+                                                      </div>
+                                                  </div>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </div>
+                              </div>
+                              <div class="js-discount-container    c-discount__content-container"
+                                   data-id="6">
+                                  <div class="c-discount__product js-discount-product  "><a
+                                          href="#"
+                                          aria-label="ادو پرفیوم زنانه روبرتو ویزاری"
+                                          class="c-discount__product-url"></a>
+                                      <div class="o-grid">
+                                          <div class="row no-gutters">
+                                              <div class="col-6">
+                                                  <div class="c-discount__img js-url">
+                                                      <div class="c-discount__bottom-bar"></div>
+                                                      <img src="img/imgslider6.jpg"
+                                                           alt="ادو پرفیوم زنانه روبرتو ویزاری مدل COQUETTEحجم 100 میلی لیتر">
+                                                  </div>
+                                              </div>
+                                              <div class="col-5">
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__price">
+                                                          <div class="c-discount__price--primary"><span
+                                                                  class="c-discount__price--original">۲۷۰,۰۰۰
+                                                                      <span>تومان</span></span><span
+                                                                  class="c-discount__price--now">۱۹۹,۰۰۰
+                                                                          <span>تومان</span></span></div>
+                                                          <div class="c-discount__price--discount">
+                                                              <div class="c-discount__price--discount-content">
+                                                                  ٪۲۷
+                                                                  <span> تخفیف </span></div>
+                                                          </div>
+                                                      </div>
+                                                      <div class="btn-invisible-call btn-invisible-call--finished-incredible">
+                                                          اتمام موجودی شگفت‌انگیز
+                                                      </div>
+                                                      <div class="c-discount__title">ادو پرفیوم زنانه
+                                                          روبرتو ویزاری مدل COQUETTEحجم 100 میلی لیتر
+                                                      </div>
+                                                      <ul class="c-discount__ul">
+                                                          <li>نوع رایحه: شیرین</li>
+                                                          <li>نوع رایحه: خنک</li>
+                                                      </ul>
+                                                  </div>
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__counter c-discount__counter--main">
+                                                          <div class="c-counter js-counter-incredible"
+                                                               data-countdown="2018-09-23 00:00:57"
+                                                               data-countdownseconds="27112"></div>
+                                                          <div class="c-discount__counter-title">زمان
+                                                              باقیمانده تا
+                                                              پایان
+                                                              سفارش
+                                                          </div>
+                                                      </div>
+                                                      <div class="c-discount__counter c-discount__counter--finished">
+                                                          <div class="c-discount__price c-discount__price--normal">
+                                                              <div class="c-discount__price--primary"><span
+                                                                      class="c-discount__price--now">۱۹۹,۰۰۰
+                                                                      تومان</span><span class="c-discount__counter-title">
+                                                                      بدون تخفیف شگفت‌انگیز
+                                                                  </span></div>
+                                                          </div>
+                                                      </div>
+                                                  </div>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </div>
+                              </div>
+                              <div class="js-discount-container    c-discount__content-container"
+                                   data-id="7">
+                                  <div class="c-discount__product js-discount-product  "><a
+                                          href=""
+                                          aria-label="ترشی میکس مکزیکی"
+                                          class="c-discount__product-url"></a>
+                                      <div class="o-grid">
+                                          <div class="row no-gutters">
+                                              <div class="col-6">
+                                                  <div class="c-discount__img js-url">
+                                                      <div class="c-discount__bottom-bar"></div>
+                                                      <img src="img/imgslider7.jpg"
+                                                           alt="ترشی میکس مکزیکی گل باز"></div>
+                                              </div>
+                                              <div class="col-5">
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__price">
+                                                          <div class="c-discount__price--primary"><span
+                                                                  class="c-discount__price--original">۱۱,۷۰۰
+                                                                      <span>تومان</span></span><span
+                                                                  class="c-discount__price--now">۷,۹۹۰
+                                                                          <span>تومان</span></span></div>
+                                                          <div class="c-discount__price--discount">
+                                                              <div class="c-discount__price--discount-content">
+                                                                  ٪۳۲
+                                                                  <span> تخفیف </span></div>
+                                                          </div>
+                                                      </div>
+                                                      <div class="btn-invisible-call btn-invisible-call--finished-incredible">
+                                                          اتمام موجودی شگفت‌انگیز
+                                                      </div>
+                                                      <div class="c-discount__title">ترشی میکس مکزیکی گل
+                                                          باز
+                                                      </div>
+                                                      <ul class="c-discount__ul">
+                                                          <li>مقدار ۵۰۰ گرم</li>
+                                                      </ul>
+                                                  </div>
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__counter c-discount__counter--main">
+                                                          <div class="c-counter js-counter-incredible"
+                                                               data-countdown="2018-09-23 00:00:57"
+                                                               data-countdownseconds="27112"></div>
+                                                          <div class="c-discount__counter-title">زمان
+                                                              باقیمانده تا
+                                                              پایان
+                                                              سفارش
+                                                          </div>
+                                                      </div>
+                                                      <div class="c-discount__counter c-discount__counter--finished">
+                                                          <div class="c-discount__price c-discount__price--normal">
+                                                              <div class="c-discount__price--primary"><span
+                                                                      class="c-discount__price--now">۷,۹۹۰
+                                                                      تومان</span><span class="c-discount__counter-title">
+                                                                      بدون تخفیف شگفت‌انگیز
+                                                                  </span></div>
+                                                          </div>
+                                                      </div>
+                                                  </div>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </div>
+                              </div>
+                              <div class="js-discount-container    c-discount__content-container"
+                                   data-id="8">
+                                  <div class="c-discount__product js-discount-product  "><a
+                                          href=""
+                                          aria-label="کفش مخصوص دویدن مردانه آلبرتین"
+                                          class="c-discount__product-url"></a>
+                                      <div class="o-grid">
+                                          <div class="row no-gutters">
+                                              <div class="col-6">
+                                                  <div class="c-discount__img js-url">
+                                                      <div class="c-discount__bottom-bar"></div>
+                                                      <img src="img/imgslider8.jpg"
+                                                           alt="کفش مخصوص دویدن مردانه آلبرتینی مدل دانشجو کد 2808">
+                                                  </div>
+                                              </div>
+                                              <div class="col-5">
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__price">
+                                                          <div class="c-discount__price--primary"><span
+                                                                  class="c-discount__price--original">۱۲۹,۰۰۰
+                                                                      <span>تومان</span></span><span
+                                                                  class="c-discount__price--now">۸۷,۰۰۰
+                                                                          <span>تومان</span></span></div>
+                                                          <div class="c-discount__price--discount">
+                                                              <div class="c-discount__price--discount-content">
+                                                                  ٪۳۳
+                                                                  <span> تخفیف </span></div>
+                                                          </div>
+                                                      </div>
+                                                      <div class="btn-invisible-call btn-invisible-call--finished-incredible">
+                                                          اتمام موجودی شگفت‌انگیز
+                                                      </div>
+                                                      <div class="c-discount__title">کفش مخصوص دویدن
+                                                          مردانه آلبرتینی مدل دانشجو کد 2808
+                                                      </div>
+                                                      <ul class="c-discount__ul">
+                                                          <li>نوع: کفش پیاده روی و دویدن</li>
+                                                          <li>جنس رویه کفش: الیاف مصنوعی</li>
+                                                      </ul>
+                                                  </div>
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__counter c-discount__counter--main">
+                                                          <div class="c-counter js-counter-incredible"
+                                                               data-countdown="2018-09-23 00:00:57"
+                                                               data-countdownseconds="27112"></div>
+                                                          <div class="c-discount__counter-title">زمان
+                                                              باقیمانده تا
+                                                              پایان
+                                                              سفارش
+                                                          </div>
+                                                      </div>
+                                                      <div class="c-discount__counter c-discount__counter--finished">
+                                                          <div class="c-discount__price c-discount__price--normal">
+                                                              <div class="c-discount__price--primary"><span
+                                                                      class="c-discount__price--now">۸۷,۰۰۰
+                                                                      تومان</span><span class="c-discount__counter-title">
+                                                                      بدون تخفیف شگفت‌انگیز
+                                                                  </span></div>
+                                                          </div>
+                                                      </div>
+                                                  </div>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </div>
+                              </div>
+                              <div class="js-discount-container    c-discount__content-container"
+                                   data-id="9">
+                                  <div class="c-discount__product js-discount-product  "><a
+                                          href="#"
+                                          aria-label="تلفن بی‌سیم پاناسونیک "
+                                          class="c-discount__product-url"></a>
+                                      <div class="o-grid">
+                                          <div class="row no-gutters">
+                                              <div class="col-6">
+                                                  <div class="c-discount__img js-url">
+                                                      <div class="c-discount__bottom-bar"></div>
+                                                      <img src="img/imgslider9.jpg"
+                                                           alt="تلفن بی‌سیم پاناسونیک مدل KX-TGD310">
+                                                  </div>
+                                              </div>
+                                              <div class="col-5">
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__price">
+                                                          <div class="c-discount__price--primary"><span
+                                                                  class="c-discount__price--original">۳۳۰,۰۰۰
+                                                                      <span>تومان</span></span><span
+                                                                  class="c-discount__price--now">۳۰۸,۰۰۰
+                                                                          <span>تومان</span></span></div>
+                                                          <div class="c-discount__price--discount">
+                                                              <div class="c-discount__price--discount-content">
+                                                                  ٪۷
+                                                                  <span> تخفیف </span></div>
+                                                          </div>
+                                                      </div>
+                                                      <div class="btn-invisible-call btn-invisible-call--finished-incredible">
+                                                          اتمام موجودی شگفت‌انگیز
+                                                      </div>
+                                                      <div class="c-discount__title">تلفن بی‌سیم پاناسونیک
+                                                          مدل KX-TGD310
+                                                      </div>
+                                                      <ul class="c-discount__ul">
+                                                          <li>تعداد گوشی های بی سیم: یک عدد</li>
+                                                          <li>تعداد خطوط: 1</li>
+                                                      </ul>
+                                                  </div>
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__counter c-discount__counter--main">
+                                                          <div class="c-counter js-counter-incredible"
+                                                               data-countdown="2018-09-23 00:00:57"
+                                                               data-countdownseconds="27112"></div>
+                                                          <div class="c-discount__counter-title">زمان
+                                                              باقیمانده تا
+                                                              پایان
+                                                              سفارش
+                                                          </div>
+                                                      </div>
+                                                      <div class="c-discount__counter c-discount__counter--finished">
+                                                          <div class="c-discount__price c-discount__price--normal">
+                                                              <div class="c-discount__price--primary"><span
+                                                                      class="c-discount__price--now">۳۰۸,۰۰۰
+                                                                      تومان</span><span class="c-discount__counter-title">
+                                                                      بدون تخفیف شگفت‌انگیز
+                                                                  </span></div>
+                                                          </div>
+                                                      </div>
+                                                  </div>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </div>
+                              </div>
+                              <div class="js-discount-container    c-discount__content-container"
+                                   data-id="10">
+                                  <div class="c-discount__product js-discount-product  "><a
+                                          href="#"
+                                          aria-label="ریمل حالت دهنده INLAY"
+                                          class="c-discount__product-url"></a>
+                                      <div class="o-grid">
+                                          <div class="row no-gutters">
+                                              <div class="col-6">
+                                                  <div class="c-discount__img js-url">
+                                                      <div class="c-discount__bottom-bar"></div>
+                                                      <img src="img/imgslider10.jpg"
+                                                           alt="ریمل حالت دهنده INLAY مدل Exreme Length">
+                                                  </div>
+                                              </div>
+                                              <div class="col-5">
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__price">
+                                                          <div class="c-discount__price--primary"><span
+                                                                  class="c-discount__price--original">۲۷,۵۰۰
+                                                                      <span>تومان</span></span><span
+                                                                  class="c-discount__price--now">۱۷,۵۰۰
+                                                                          <span>تومان</span></span></div>
+                                                          <div class="c-discount__price--discount">
+                                                              <div class="c-discount__price--discount-content">
+                                                                  ٪۳۷
+                                                                  <span> تخفیف </span></div>
+                                                          </div>
+                                                      </div>
+                                                      <div class="btn-invisible-call btn-invisible-call--finished-incredible">
+                                                          اتمام موجودی شگفت‌انگیز
+                                                      </div>
+                                                      <div class="c-discount__title">ریمل حالت دهنده INLAY
+                                                          مدل Exreme Length
+                                                      </div>
+                                                      <ul class="c-discount__ul">
+                                                          <li>ضد آب: خیر</li>
+                                                      </ul>
+                                                  </div>
+                                                  <div class="c-discount__row-container">
+                                                      <div class="c-discount__counter c-discount__counter--main">
+                                                          <div class="c-counter js-counter-incredible"
+                                                               data-countdown="2018-09-23 00:00:57"
+                                                               data-countdownseconds="27112"></div>
+                                                          <div class="c-discount__counter-title">زمان
+                                                              باقیمانده تا
+                                                              پایان
+                                                              سفارش
+                                                          </div>
+                                                      </div>
+                                                      <div class="c-discount__counter c-discount__counter--finished">
+                                                          <div class="c-discount__price c-discount__price--normal">
+                                                              <div class="c-discount__price--primary"><span
+                                                                      class="c-discount__price--now">۱۷,۵۰۰
+                                                                      تومان</span><span class="c-discount__counter-title">
+                                                                      بدون تخفیف شگفت‌انگیز
+                                                                  </span></div>
+                                                          </div>
+                                                      </div>
+                                                  </div>
+                                              </div>
+                                          </div>
+                                      </div>
+                                  </div>
+                              </div>
+                          </div>
+                          <div class="c-discount__aside c-discount__aside_custom">
+                              <div class="c-discount__aside-container js-discount-slider">
+                                  <ul class="c-discount__aside-ul">
+                                      <li class="c-discount__aside-li"><a href="#"
+                                                                          class="c-discount__aside-a js-discount-item   is-active"
+                                                                          data-id="1"><span>پخش کننده خانگی مکسیدر </span></a>
+                                      </li>
+                                      <li class="c-discount__aside-li"><a href="#"
+                                                                          class="c-discount__aside-a js-discount-item  "
+                                                                          data-id="2"><span>ادو تویلت مردانه داویدف</span></a>
+                                      </li>
+                                      <li class="c-discount__aside-li"><a href="#"
+                                                                          class="c-discount__aside-a js-discount-item  "
+                                                                          data-id="3"><span>ماشین ظرفشویی رومیزی هاردستون </span></a>
+                                      </li>
+                                      <li class="c-discount__aside-li"><a href="#"
+                                                                          class="c-discount__aside-a js-discount-item  "
+                                                                          data-id="4"><span>کیف اداری </span></a>
+                                      </li>
+                                      <li class="c-discount__aside-li"><a href="#"
+                                                                          class="c-discount__aside-a js-discount-item  "
+                                                                          data-id="5"><span>لامپ ال ای دی 12 وات بروکس </span></a>
+                                      </li>
+                                      <li class="c-discount__aside-li"><a href="#"
+                                                                          class="c-discount__aside-a js-discount-item  "
+                                                                          data-id="6"><span>ادو پرفیوم زنانه روبرتو ویزاری</span></a>
+                                      </li>
+                                      <li class="c-discount__aside-li"><a href="#"
+                                                                          class="c-discount__aside-a js-discount-item  "
+                                                                          data-id="7"><span>ترشی میکس مکزیکی</span></a>
+                                      </li>
+                                      <li class="c-discount__aside-li"><a href="#"
+                                                                          class="c-discount__aside-a js-discount-item  "
+                                                                          data-id="8"><span>کفش مخصوص دویدن مردانه آلبرتین</span></a>
+                                      </li>
+                                      <li class="c-discount__aside-li"><a href="#"
+                                                                          class="c-discount__aside-a js-discount-item  "
+                                                                          data-id="9"><span>تلفن بی‌سیم پاناسونیک </span></a>
+                                      </li>
+                                      <li class="c-discount__aside-li"><a href="#"
+                                                                          class="c-discount__aside-a js-discount-item  "
+                                                                          data-id="10"><span>ریمل حالت دهنده INLAY</span></a>
+                                      </li>
+                                  </ul>
+                                  <a href="#"
+                                     class="btn btn-info btn_custom1">
+                                      <i class="material-icons">
+                                       
+                                      </i>
+                                      مشاهده همه شگفت‌انگیزها
+                                  </a></div>
+                              <div class="c-discount__aside-btn-next js-discount-slider-next">
+                                  <i class="material-icons">
+                              
+                                  </i>
+                              </div>
+                              <div class="c-discount__aside-btn-prev js-discount-slider-prev">
+                                  <i class="material-icons">
+                                      
+                                  </i>
+                              </div>
+                          </div>
+                        </div>
+                      </div>
+                    </section>
+                </div>
+            </div>
+          </div>
+
+          <!-- ............ -->
+
+          <div class=" order-1 order-sm-1 order-md-1 order-lg-1 mt-1 my-lg-0 cource-section  p-0 p-sm-0 p-md-0 p-lg-4 ">
+            <div class="d-flex justify-content-between mb-3" style="margin-top: 110px;">
+              <h6 style="font-weight: 700; font-size: 18px; border-bottom: 3px solid rgb(32, 16, 124);">کنسول بازی</h5>
+              <a href="#" class="btn btn-outline-dark rounded-5">همه رو ببین</a>
+            </div>
+          </div>
+
+          <div class="owl-carousel owl-theme mb-5">
+            <div class="item">
+              <div class="card border-0" style="box-shadow: 0 0 10px 0px #888;">
+                <img src="../img/Sony.jpg" class="card-img-top" alt="..." width="100%">
+                <div class="card-body">
+                  <p class="card-title " style=" font-size:16px; font-weight: 500; color: rgb(0, 183, 255);">دسته بازی play station 5</p>
+                  <div class="card-text row ">
+                    <i class="text-secodary">5,000,000  تومان</i>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="card border-0" style="box-shadow: 0 0 10px 0px #888;">
+                <img src="../img/Sony.jpg" class="card-img-top" alt="..." width="100%">
+                <div class="card-body">
+                  <p class="card-title " style=" font-size:16px; font-weight: 500; color: rgb(0, 183, 255);">دسته بازی play station 5</p>
+                  <div class="card-text row">
+                    <i class="text-secodary">5,000,000  تومان</i>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="card border-0" style="box-shadow: 0 0 10px 0px #888;">
+                <img src="../img/Sony.jpg" class="card-img-top" alt="..." width="100%">
+                <div class="card-body">
+                  <p class="card-title " style=" font-size:16px; font-weight: 500; color: rgb(0, 183, 255);">دسته بازی play station 5</p>
+                  <div class="card-text row ">
+                    <i class="text-secodary">5,000,000  تومان</i>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="card border-0" style="box-shadow: 0 0 10px 0px #888;">
+                <img src="../img/Sony.jpg" class="card-img-top" alt="..." width="100%">
+                <div class="card-body">
+                  <p class="card-title " style=" font-size:16px; font-weight: 500; color: rgb(0, 183, 255);">دسته بازی play station 5</p>
+                  <div class="card-text row ">
+                    <i class="text-secodary">5,000,000  تومان</i>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="card border-0" style="box-shadow: 0 0 10px 0px #888;">
+                <img src="../img/Sony.jpg" class="card-img-top" alt="..." width="100%">
+                <div class="card-body">
+                  <p class="card-title " style=" font-size:16px; font-weight: 500; color: rgb(0, 183, 255);">دسته بازی play station 5</p>
+                  <div class="card-text row ">
+                    <i class="text-secodary">5,000,000  تومان</i>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+                <!-- ......  -->
+
+          <div class="row">
+            <p class="h5" style="font-weight: bold; width: fit-content; padding-bottom: 5px; border-bottom: 3px solid rgb(32, 16, 124);">برند های ویژه</p>
+            <div class="owl-carousel owl-theme mb-5">
+              <div class="item">
+                <img src="img/intel.png"  alt="...">
+              </div>
+              <div class="item">
+                <img src="img/playstation.png"  alt="...">
+              </div>
+              <div class="item">
+                <img src="img/lenovo.png"  alt="...">
+              </div>
+              <div class="item">
+                <img src="img/asus.png"  alt="...">
+              </div>
+              <div class="item">
+                <img src="img/intel.png"  alt="...">
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+
+
+<!-- start footer -->
+<footer class="container-fluid bg_footer">
+  <div class="row " style="background-color: rgb(218, 236, 253);">
+      <div class="col-md-3 col-6 serv text-center">
+          <img src="img/serv3.svg" alt="">
+          <p>ضمانت اصل بودن کالا</p>
+      </div>
+      <div class="col-md-3 col-6 serv text-center">
+          <img src="img/serv4.svg" alt="">
+          <p>هفت روز ضمانت بازگشت</p>
+      </div>
+      <div class="col-md-3 col-6 serv text-center">
+          <img src="img/serv2.svg" alt="">
+          <p>پرداخت درب منزل</p>
+      </div>
+      <div class="col-md-3 col-6 serv text-center">
+          <img src="img/serv1.svg" alt="">
+          <p>پشتیبانی همه روزه</p>
+      </div>
+  </div>
+  <div class="container border-bottom pb-3 pt-3">
+      <div class="row">
+          <div class="col-6 col-sm">
+              <div class="box_footer_links">
+                  <p><a href="#">راهنمایی خرید از تاپ کالا</a></p>
+                  <ul>
+                      <li><a href="#">نحوه ثبت سفارش</a></li>
+                      <li><a href="#">رویه ارسال سفارش</a></li>
+                      <li><a href="#">شیوه های پرداخت</a></li>
+                  </ul>
+              </div>
+          </div>
+          <div class="col-6 col-sm">
+              <div class="box_footer_links">
+                  <p><a href="#">خدمات مشتریان</a></p>
+                  <ul>
+                      <li><a href="#">پاسخ به پرسش های متداول</a></li>
+                      <li><a href="#">رویه های بازگردانی کالا</a></li>
+                      <li><a href="#">شرایط استفاده</a></li>
+                      <li><a href="#">حریم خصوصی</a></li>
+                  </ul>
+              </div>
+          </div>
+          <div class="col-6 col-sm mt-5 mt-sm-0">
+              <div class="box_footer_links">
+                  <p><a href="#">با تاپ کالا</a></p>
+                  <ul>
+                      <li><a href="#">فروش در تاپ کالا</a></li>
+                      <li><a href="#">همکاری با سازمان‌ها</a></li>
+                      <li><a href="#">فرصت‌های شغلی</a></li>
+                      <li><a href="#">تماس با تاپ کالا</a></li>
+                      <li><a href="#">درباره تاپ کالا</a></li>
+                  </ul>
+              </div>
+          </div>
+          <div class="col-6 col-sm mt-5 mt-sm-0">
+            <div class="footer_form">
+                <p>از تخفیف‌ها و جدیدترین‌های تاپ کالا باخبر شوید:
+                </p>
+                <form>
+                    <div class="input-group text-right">
+                        <input type="text" class="form-control form-control-sm rounded-right bg-white input_search" placeholder="آدرس ایمیل خود را وارد کنید">
+                        <div class="input-group-prepend">
+                          <div class="input-group-text bg-info border-0 " style="position: absolute; padding: 6px; left: 0px; border-radius: 0;">
+                            <a href="#" class="text-white">ارسال</a>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+                <p class="pt-4">تاپ کالا را در شبکه‌های اجتماعی دنبال کنید:
+                </p>
+                <div class="social_instagram text-center">
+                    <a href="#"><img src="img/instagrams.svg" class="px-1" alt="">اینستاگرام تاپ کالا</a>
+                </div>
+            </div>
+        </div>
+      </div>
+  </div>
+  <div class="container pt-3">
+      <div class="row">
+          <div class="footer_box_right ml-auto">
+              <p>هفت روز هفته ، ۲۴ ساعت شبانه‌روز پاسخگوی شما هستیم</p>
+              <ul class="list-inline">
+                  <li class="list-inline-item">شماره تماس :<a href="#">۶۱۹۳۰۰۰۰ - ۰۲۱,۹۵۱۱۹۰۹۵ - ۰۲۱  </a></li>
+                  <li class="list-inline-item">آدرس ایمیل :<a href="#">info@topkala.com
+                  </a></li>
+              </ul>
+          </div>
+      </div>
+  </div>
+</footer>
+
+
+
+
+
+
+  <!-- <footer class="shadow_custom1">
+    <div class="container-fluid container_custom2">
+      <div class="row">
+        <div class="col-12 col-md-5 mt-3">
+          <form action="#" class="form_custom3 ms-4">
+            <input type="email" name=""  placeholder="ایمیلتو وارد کن">
+            <button class=" btn_custom3" type="button" >عضویت در خبرنامه</button>
+          </form>
+          <div class="row mt-3">
+            <div class="col-6 footer_style_1">
+              <ul>
+                <li><a href="#">آموزش رایگان سی شارپ C#</a></li>
+                <li><a href="#">آموزش رایگان پایتون</a></li>
+                <li><a href="#">آموزش رایگان PHP</a></li>
+                <li><a href="#">اموزش رایگان جاوااسکریپت</a></li>
+              </ul>
+            </div>
+            <div class="col-6 mt-5">
+              <span class="bi bi-instagram text-white" style="font-size: large;"></span>
+              <span class="bi bi-linkedin text-white" style="font-size: large;"></span>
+              <span class="bi bi-twitter text-white" style="font-size: large;"></span>
+              <span class="bi bi-telegram text-white" style="font-size: large;"></span>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-5 mt-3">
+          <h4 class="text-white">کدیاد</h4>
+          <p class="mt-3 text-white" style="font-size: 16px; line-height: 1.7;">
+            کدیاد، تیمی تشکیل شده از مدرسان متخصص در زمینه‌ی برنامه‌نویسی می‌باشد. این تیم با هدف چشاندن لذت کدنویسی و کمک به افراد علاقه‌مند این علم تشکیل شده است. در کدیاد دوره‌های آموزش متعددی برای یادگیری تمام زبان‌های برنامه نویسی و مباحث دیگر این علم از جمله فریم ورک ها یا بلاک چین و غیره، وجود دارد. هدف ما در کدیاد، همواره آموزش صفر تا صد برنامه نویسی به علاقه‌مندان همراه با مسیر یادگیری متفاوت می‌باشد.
+          </p>
+        </div>
+        <div class="col-12 col-md-2 mt-5">
+          <img src="https://codeyad.com/assets/images/enamad.png" alt="" class=" namad_custom1">
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="row pt-3" style="text-align: center;">
+    <p>هر کسی باید یاد بگیره که چه‌طور کد بزنه چرا که برنامه‌نویسی به شما یاد می‌ده که چه‌طور فکر کنید.</p>
+  </div>
+ -->
+
+
+
+
+ <!-- ------------------------------------------------------------------------------------------ -->
+    <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa"
+    crossorigin="anonymous"
+    ></script>
+    <!-- یا -->
+
+    <!-- <script src="bootstrap.bundle.min.js" 
+    integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script> -->
+
+    <script src="js/slider1.js"></script>
+    <script src="js/slider2.js"></script>
+    <script src="../js/owl.carousel.min.js"></script>
+
+    <script>
+      var menuIcon=document.querySelector(".hamburger_menu");
+      var navBar=document.querySelector(".navbar");
+
+      menuIcon.addEventListener("click",()=>{
+      navBar.classList.toggle("change")
+      })
+    </script>
+
+    <script>
+        $(document).ready()
+        {
+            var owl = $('.owl-carousel');
+            owl.owlCarousel({
+                items:3,
+                rtl: true,
+                nav: true,
+                loop: false,
+                autoPlay:true, 
+                margin:10,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 3
+                    }
+                }
+            });
+        }
+
+    </script>
+
+
+</body>
+</html>
+
+
+
